@@ -1,4 +1,5 @@
 ## Hi there 👋 I am klayon
+<img width="1246" height="400" alt="Frame 3" src="https://github.com/user-attachments/assets/ab05fc96-8df4-40b3-bf41-9e708047166f" />
 
 <!--
 **ratui-dev/ratui-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
